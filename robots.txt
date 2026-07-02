@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://frankfurt-am-main.softwareentwickler.app/sitemap.xml
